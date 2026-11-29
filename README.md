@@ -14,8 +14,8 @@ Projet réalisé en **deuxième année de licence informatique (L2, 2025-2026)**
 
 | Auteur | Contribution |
 |---|---|
-| **Nahil Azrar** | Majorité du code du jeu (hors interface graphique) |
-| **Ayoub Mahjoub** | Interface graphique SDL2 (`Viewer`) |
+| **Nahil Azrar** | Majorité du code du jeu |
+| **Ayoub Mahjoub** | Interface graphique SDL2 (`Viewer`) et une partie du développement, notamment les dernières fonctionnalités |
 
 Le [cahier des charges](docs/cahier_des_charges.pdf) (UML, diagramme de Gantt) détaille la conception du projet.
 
