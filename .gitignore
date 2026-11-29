@@ -1,0 +1,11 @@
+# Compilation
+build/
+
+# Documentation générée par Doxygen
+html/
+latex/
+
+# Fichiers système / éditeurs
+.vscode/
+.DS_Store
+*.bak
