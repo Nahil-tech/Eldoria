@@ -23,7 +23,7 @@ ProductionBuilding::ProductionBuilding(int posX, int posY, ProductionType t, int
     switch (pType) {
         case FARM:
             workerCost = 2;
-            baseProduction = 3;
+            baseProduction = 6;
             productedResource = FOOD;
             break;
 
@@ -106,8 +106,8 @@ void ProductionBuilding::testRegressions() {
     assert(farm.getType() == FARM);
     assert(farm.getProducedResource() == FOOD);
     assert(farm.getWorkerCost() == 2);
-    assert(farm.getBaseProduction() == 3);
-    assert(farm.getProduction() == 3 * 2); // baseProduction * level
+    assert(farm.getBaseProduction() == 6);
+    assert(farm.getProduction() == 6 * 2); // baseProduction * level
 
     ProductionBuilding mine(1, 1, MINE);
     assert(mine.getLevel() == 1);
